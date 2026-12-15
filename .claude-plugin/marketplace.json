@@ -1,0 +1,19 @@
+{
+  "name": "free-up-marketplace",
+  "owner": {
+    "name": "Mshoaib04",
+    "url": "https://github.com/Mshoaib04"
+  },
+  "metadata": {
+    "description": "Disk space cleanup skill for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "free-up",
+      "source": "./",
+      "description": "Find what is filling your disk on Windows, macOS or Linux and free space safely.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

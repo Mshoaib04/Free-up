@@ -1,0 +1,21 @@
+{
+  "name": "free-up",
+  "version": "1.0.0",
+  "description": "Find what is filling your disk on Windows, macOS or Linux and free space safely: read-only scan, plain-language report, guarded cleaning, cache relocation and prevention tips.",
+  "author": {
+    "name": "Mshoaib04",
+    "url": "https://github.com/Mshoaib04"
+  },
+  "homepage": "https://github.com/Mshoaib04/Free-up",
+  "repository": "https://github.com/Mshoaib04/Free-up",
+  "license": "MIT",
+  "keywords": [
+    "disk-space",
+    "cleanup",
+    "storage",
+    "cache",
+    "windows",
+    "macos",
+    "linux"
+  ]
+}
